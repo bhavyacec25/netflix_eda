@@ -1,0 +1,247 @@
+{
+  "dataset": {
+    "rows": 7787,
+    "columns": 23,
+    "raw_columns": 12,
+    "duplicate_rows": 0,
+    "missing_before": {
+      "director": 2389,
+      "cast": 718,
+      "country": 507,
+      "date_added": 10,
+      "rating": 7
+    },
+    "release_year_min": 1925,
+    "release_year_max": 2021,
+    "date_added_min": "2008-01-01",
+    "date_added_max": "2021-01-16"
+  },
+  "movies_vs_tv": {
+    "total_titles": 7787,
+    "movies_count": 5377,
+    "movies_pct": 69.05,
+    "tv_shows_count": 2410,
+    "tv_shows_pct": 30.95,
+    "movie_to_tv_ratio": 2.23
+  },
+  "countries": {
+    "unique_countries": 117,
+    "missing_country_titles": 507,
+    "top_10_countries": [
+      {
+        "country": "United States",
+        "total": 3297,
+        "movies": 2431,
+        "tv_shows": 866,
+        "tv_pct": 26.3
+      },
+      {
+        "country": "India",
+        "total": 990,
+        "movies": 915,
+        "tv_shows": 75,
+        "tv_pct": 7.6
+      },
+      {
+        "country": "United Kingdom",
+        "total": 723,
+        "movies": 467,
+        "tv_shows": 256,
+        "tv_pct": 35.4
+      },
+      {
+        "country": "Canada",
+        "total": 412,
+        "movies": 286,
+        "tv_shows": 126,
+        "tv_pct": 30.6
+      },
+      {
+        "country": "France",
+        "total": 349,
+        "movies": 265,
+        "tv_shows": 84,
+        "tv_pct": 24.1
+      },
+      {
+        "country": "Japan",
+        "total": 287,
+        "movies": 103,
+        "tv_shows": 184,
+        "tv_pct": 64.1
+      },
+      {
+        "country": "Spain",
+        "total": 215,
+        "movies": 158,
+        "tv_shows": 57,
+        "tv_pct": 26.5
+      },
+      {
+        "country": "South Korea",
+        "total": 212,
+        "movies": 55,
+        "tv_shows": 157,
+        "tv_pct": 74.1
+      },
+      {
+        "country": "Germany",
+        "total": 199,
+        "movies": 157,
+        "tv_shows": 42,
+        "tv_pct": 21.1
+      },
+      {
+        "country": "Mexico",
+        "total": 154,
+        "movies": 101,
+        "tv_shows": 53,
+        "tv_pct": 34.4
+      }
+    ]
+  },
+  "genres": {
+    "unique_genres": 42,
+    "avg_genres_per_title": 2.19,
+    "top_10_overall": [
+      {
+        "genre": "International Movies",
+        "count": 2437
+      },
+      {
+        "genre": "Dramas",
+        "count": 2106
+      },
+      {
+        "genre": "Comedies",
+        "count": 1471
+      },
+      {
+        "genre": "International TV Shows",
+        "count": 1199
+      },
+      {
+        "genre": "Documentaries",
+        "count": 786
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 721
+      },
+      {
+        "genre": "TV Dramas",
+        "count": 704
+      },
+      {
+        "genre": "Independent Movies",
+        "count": 673
+      },
+      {
+        "genre": "Children & Family Movies",
+        "count": 532
+      },
+      {
+        "genre": "Romantic Movies",
+        "count": 531
+      }
+    ],
+    "top_5_movie_genres": [
+      {
+        "genre": "International Movies",
+        "count": 2437
+      },
+      {
+        "genre": "Dramas",
+        "count": 2106
+      },
+      {
+        "genre": "Comedies",
+        "count": 1471
+      },
+      {
+        "genre": "Documentaries",
+        "count": 786
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 721
+      }
+    ],
+    "top_5_tv_genres": [
+      {
+        "genre": "International TV Shows",
+        "count": 1199
+      },
+      {
+        "genre": "TV Dramas",
+        "count": 704
+      },
+      {
+        "genre": "TV Comedies",
+        "count": 525
+      },
+      {
+        "genre": "Crime TV Shows",
+        "count": 427
+      },
+      {
+        "genre": "Kids' TV",
+        "count": 414
+      }
+    ]
+  },
+  "year_trends": {
+    "peak_release_year": 2018,
+    "peak_release_count": 1121,
+    "peak_added_year": 2019,
+    "peak_added_count": 2153,
+    "added_2019": 2153,
+    "added_2020": 2009,
+    "added_2021_partial": 117,
+    "tv_share_2016_added_pct": 41.8,
+    "tv_share_2020_added_pct": 34.7,
+    "titles_missing_date_added": 10
+  },
+  "duration": {
+    "movie_mean_min": 99.3,
+    "movie_median_min": 98.0,
+    "movie_iqr_min": [
+      86.0,
+      114.0
+    ],
+    "movie_min": {
+      "title": "Silent",
+      "duration_min": 3
+    },
+    "movie_max": {
+      "title": "Black Mirror: Bandersnatch",
+      "duration_min": 312
+    },
+    "tv_single_season_count": 1608,
+    "tv_single_season_pct": 66.7,
+    "tv_max_seasons": {
+      "title": "Grey's Anatomy",
+      "seasons": 16
+    }
+  },
+  "ratings_and_lag": {
+    "top_rating": "TV-MA",
+    "top_rating_count": 2863,
+    "top_3_ratings": [
+      {
+        "rating": "TV-MA",
+        "count": 2863
+      },
+      {
+        "rating": "TV-14",
+        "count": 1931
+      },
+      {
+        "rating": "TV-PG",
+        "count": 806
+      }
+    ],
+    "median_lag_years": 1.0,
+    "same_year_added_pct": 36.4
+  }
+}
